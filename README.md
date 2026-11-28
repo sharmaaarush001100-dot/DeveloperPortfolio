@@ -16,12 +16,12 @@ LinkedIn: https://www.linkedin.com/in/aarush-sharma-541453452
 - ShellScripts/ - sysinfo.sh and backup.sh, with sysinfo output (Q2)
 - API/ - GitHub profile JSON, sample posts JSON, API summary and fetch script (Q3)
 - Portfolio/ - Resume (PDF) and learning roadmap (Q4)
-- Screenshots/ - Backup demo image
+- IMG-20261128-WA2125.jpg - Backup demo image (see Screenshots section below)
 - index.html - Portfolio website, for GitHub Pages
 
 ## Screenshots
 
-- Screenshots/backup_demo.png - backup.sh success output, rendered from the real output text.
+- IMG-20261128-WA2125.jpg (at the repo root) - backup.sh success output, rendered from the real output text. It was sent as Screenshots/backup_demo.png, but WhatsApp renamed it to IMG-20261128-WA2125.jpg and converted it to JPG when it was downloaded and uploaded, and GitHub mobile web does not offer a rename option for image files. The image content is the real backup success output.
 - GitHub profile screenshot: not included. No headless browser was available in this environment to take a real screenshot, so no fake one was made. To be added by the student.
 - LinkedIn profile screenshot: not included. No LinkedIn access is available here. To be added by the student from his own LinkedIn profile.
 
