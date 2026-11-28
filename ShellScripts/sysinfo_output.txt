@@ -1,0 +1,21 @@
+System Information Report
+Name: Aarush Sharma
+Roll Number: 2601730129
+Date: Sat Nov 28 16:53:44 UTC 2026
+
+CPU:
+CPU(s):                                  4
+Model name:                              AMD EPYC 9D25 126-Core Processor
+NUMA node0 CPU(s):                       0-3
+
+Memory:
+total used free
+Mem: 7.7Gi 7.3Gi
+
+Top 3 Processes by CPU:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         706  4.3  3.9 1877648 323108 ?      Sl   16:20   1:25 /opt/hatch/bin/hatch daemon --runtime-cell-leader=2485
+root         766  0.0  0.0  32560  5184 ?        Sl   16:20   0:01 /opt/hatch/bin/hatch-execd --runtime-cell-leader=2485
+root           1  0.0  0.0  21076  5780 ?        Ss   16:20   0:00 /usr/lib/systemd/systemd
+
+Report generated successfully

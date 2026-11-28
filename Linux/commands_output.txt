@@ -1,0 +1,66 @@
+=== ls -la ~ ===
+total 32
+drwxrws--- 1 root   nogroup   556 Nov 28 16:52 .
+drwxr-xr-x 1 root   root       10 Nov 28 16:20 ..
+drwxrws--- 1 root   nogroup    38 Nov 27 06:15 .cache
+drwx--S--- 1 root   nogroup    12 Nov 28 15:05 .config
+drwxrws--- 1 root   nogroup     0 Nov 26 03:25 .hatch-db-change-signals
+drwxrws--- 1 root   nogroup    16 Nov 26 04:08 .local
+drwxr-sr-x 1 nobody nogroup    10 Nov 26 03:25 .pki
+drwx------ 1 root   nogroup    48 Nov 26 03:25 .ssh
+d--------- 2 nobody nogroup    40 Nov 28 16:20 .stagged-uploads
+-rw-rw---- 1 root   nogroup   886 Nov 26 03:25 AGENTS.md
+-rw-rw---- 1 root   nogroup   113 Nov 26 03:25 HEARTBEAT.md
+-rw-rw---- 1 root   nogroup   276 Nov 26 03:25 IDENTITY.md
+-rw-rw---- 1 root   nogroup  3559 Nov 28 16:50 MEMORY.md
+-rw-rw---- 1 root   nogroup  1131 Nov 28 08:46 PROACTIVE_PREFERENCES.md
+-rw-rw---- 1 root   nogroup   795 Nov 26 03:25 SOUL.md
+drwxrws--- 1 root   nogroup    40 Nov 28 15:24 Storage_Analysis
+-rw-rw---- 1 root   nogroup   337 Nov 26 03:25 TOOLS.md
+-rw-rw---- 1 root   nogroup   330 Nov 26 03:25 USER.md
+drwxrws--- 1 root   nogroup 17136 Nov 28 16:52 agents
+drwxr-xr-x 6 nobody nogroup    94 Jan  1  1980 assets
+drwxrws--- 1 root   nogroup    36 Nov 28 16:52 capstone
+drwxrws--- 1 root   nogroup   246 Nov 28 12:49 config
+drwxrws--- 1 root   nogroup    36 Nov 28 15:45 cs102_lab
+drwxrws--- 1 root   nogroup     8 Nov 28 15:50 cse103_lab
+drwxrws--- 1 root   nogroup    30 Nov 26 09:13 data
+drwxrws--- 1 root   nogroup   670 Nov 26 03:31 docs
+drwxrws--- 1 root   nogroup    44 Nov 26 12:16 dreams
+drwxrws--- 1 root   nogroup    82 Nov 26 03:25 hooks
+drwxrws--- 1 root   nogroup   126 Nov 27 18:45 memory
+-rw-rw---- 1 root   nogroup     0 Nov 26 03:25 runtime.lock
+drwxrws--- 1 root   nogroup    78 Nov 26 03:25 subscriptions
+drwxrws--- 1 root   nogroup   200 Nov 26 04:03 user
+drwxrws--- 1 root   nogroup   404 Nov 27 04:03 workspace
+
+=== ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.0  21076  6052 ?        Ss   16:20   0:00 /usr/lib/systemd/systemd
+root          17  0.0  0.0  34096  4780 ?        Ss   16:20   0:00 /usr/lib/systemd/systemd-journald
+root         706  4.2  4.1 1877648 340848 ?      Sl   16:20   1:21 /opt/hatch/bin/hatch daemon --runtime-cell-leader=2485
+root         766  0.0  0.0  32560  5104 ?        Sl   16:20   0:01 /opt/hatch/bin/hatch-execd --runtime-cell-leader=2485
+root        5053  0.0  0.0   4344  3432 ?        S    16:52   0:00 /bin/bash --norc --noprofile -c umask 0007; cd ~/capstone/DeveloperPortfolio { echo "=== ls -la ~ ==="; ls -la ~; echo; echo "=== ps aux | head -10 ==="; ps aux | head -10; echo; echo "=== df -h ==="; df -h; echo; echo "=== free -h ==="; free -h; } > Linux/commands_output.txt cat Linux/commands_output.txt echo ===API=== curl -s https://api.github.com/users/sharmaaarush001100-dot -o API/github_profile.json && cat API/github_profile.json echo; curl -s https://jsonplaceholder.typicode.com/posts -o API/sample_posts.json && head -c 600 API/sample_posts.json; echo jq length API/sample_posts.json; jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}' API/github_profile.json
+root        5055  0.0  0.0   7916  4064 ?        R    16:52   0:00 ps aux
+root        5056  0.0  0.0   2728  1656 ?        S    16:52   0:00 head -10
+
+=== df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         7.5G   66M  7.5G   1% /
+tmpfs           512M   12K  512M   1% /tmp
+tmpfs           4.0M     0  4.0M   0% /sys
+tmpfs           4.0M     0  4.0M   0% /dev
+tmpfs           794M     0  794M   0% /dev/shm
+tmpfs           1.6G   40K  1.6G   1% /run
+tmpfs           1.6G  9.5M  1.6G   1% /run/hatch/auth
+/dev/mapper/rv  150G  409M  149G   1% /run/hatch/resume
+tmpfs           5.0M     0  5.0M   0% /run/lock
+/dev/mapper/rv  150G  409M  149G   1% /home/hatch
+overlay         1.6G  9.5M  1.6G   1% /opt/hatch/connectors
+overlay         1.6G  9.5M  1.6G   1% /opt/hatch/bin
+tmpfs           2.0G     0  2.0G   0% /var/tmp
+
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       7.3Gi       191Mi        63Mi       594Mi       479Mi
+Swap:          1.0Gi       378Mi       645Mi
